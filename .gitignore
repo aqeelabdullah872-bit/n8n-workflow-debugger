@@ -1,0 +1,8 @@
+# n8n exports and runs can contain credentials and personal data
+*.json
+.env*
+*.key
+*.pem
+__pycache__/
+.pytest_cache/
+.venv/
