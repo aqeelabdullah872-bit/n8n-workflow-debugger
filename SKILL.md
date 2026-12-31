@@ -135,6 +135,9 @@ A copy can still send real messages or write real data. Use test credentials or 
 
 ## Three-failure report
 
+**This report is mandatory.** Never skip it or replace it with a normal debug answer. At the start, check how many
+times this workflow has failed. If you cannot see the run list, ask.
+
 Write this report when the same workflow has three or more distinct failed executions, either supplied by the
 user or shown in its run list. Pass them all to `--failed`; `failure_summary` counts them. Use the latest three
 unless the user picks others. They need not be consecutive.
